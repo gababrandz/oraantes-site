@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de privacidad de OraAntes</title>
+<meta name="description" content="Qué datos usa la app OraAntes, para qué y dónde se guardan. Tus intenciones se quedan en tu teléfono. La app no guarda tus chats ni tus fotos.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://oraantes.com/privacidad">
+<link rel="alternate" hreflang="es" href="https://oraantes.com/privacidad">
+<link rel="alternate" hreflang="en" href="https://oraantes.com/privacy">
+<meta name="theme-color" content="#14110E">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#1a202c;line-height:1.7;background:#fff;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+.container{max-width:1240px;margin:0 auto;padding:0 24px}
+header{background:rgba(255,255,255,0.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(15,23,42,0.08);position:sticky;top:0;z-index:100}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;max-width:1240px;margin:0 auto}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:80px;width:auto;display:block}
+.nav-links{display:flex;gap:36px;align-items:center}
+.nav-links a{color:#475569;text-decoration:none;font-weight:500;font-size:15px;transition:color 0.2s}
+.nav-links a:hover{color:#0f172a}
+.nav-cta{background:#0f172a;color:#fff!important;padding:11px 22px;border-radius:8px;font-weight:600!important;font-size:14px!important}
+.nav-lang{font-size:13px;color:#64748b;text-decoration:none;padding:6px 12px;border:1px solid #e2e8f0;border-radius:6px;font-weight:600}
+.nav-lang:hover{color:#0f172a;border-color:#cbd5e1}
+.page-header{background:#0f172a;color:#fff;padding:80px 0 60px;position:relative;overflow:hidden}
+.page-header::before{content:'';position:absolute;top:-50%;left:-20%;width:140%;height:200%;background:radial-gradient(ellipse at 30% 30%,rgba(59,130,246,0.15) 0%,transparent 50%);pointer-events:none}
+.page-header-inner{position:relative}
+.page-header .eyebrow{color:#93c5fd;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:10px}
+.page-header h1{font-size:44px;font-weight:900;margin-bottom:12px;letter-spacing:-1px;line-height:1.15}
+.page-header .meta{color:#94a3b8;font-size:14px;font-weight:500}
+.legal-content{max-width:820px;margin:0 auto;padding:60px 24px 80px}
+.legal-intro{color:#334155;font-size:16px;margin-bottom:40px;padding:20px 24px;background:#f8fafc;border-left:4px solid #3b82f6;border-radius:6px}
+.legal-content h2{font-size:22px;font-weight:800;color:#0f172a;margin:44px 0 16px;letter-spacing:-0.3px}
+.legal-content h2:first-of-type{margin-top:0}
+.legal-content h3{font-size:17px;font-weight:700;color:#0f172a;margin:24px 0 10px}
+.legal-content p{color:#334155;margin-bottom:14px;font-size:15px}
+.legal-content strong{color:#0f172a;font-weight:700}
+.legal-content ul,.legal-content ol{margin:14px 0 16px 22px;color:#334155}
+.legal-content li{margin-bottom:8px;font-size:15px}
+.legal-content a{color:#2563eb;text-decoration:none}
+.legal-content a:hover{text-decoration:underline}
+.callout{background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:20px 24px;margin:20px 0;color:#334155;font-size:15px}
+.callout strong{display:block;margin-bottom:6px;color:#0f172a}
+.callout.warn{background:#fff7ed;border-color:#fed7aa}
+.data-table{width:100%;border-collapse:collapse;margin:16px 0 24px;font-size:14px;color:#334155}
+.data-table th{text-align:left;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#64748b;padding:10px 12px;border-bottom:2px solid #e2e8f0}
+.data-table td{padding:12px;border-bottom:1px solid #e2e8f0;vertical-align:top}
+.data-table td:first-child{font-weight:600;color:#0f172a}
+.faq details{border:1px solid #e2e8f0;border-radius:10px;padding:0 18px;margin-bottom:12px;background:#fff}
+.faq summary{cursor:pointer;font-weight:700;color:#0f172a;font-size:16px;padding:16px 0;list-style:none;position:relative;padding-right:28px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:0;top:14px;font-size:20px;color:#64748b}
+.faq details[open] summary::after{content:'\2212'}
+.faq details>*:not(summary){margin-bottom:14px}
+.links-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 8px}
+.links-grid a{display:block;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;font-weight:600;color:#0f172a!important;background:#f8fafc}
+.links-grid a span{display:block;font-weight:500;font-size:13px;color:#64748b}
+.badge{display:inline-block;background:#1e293b;color:#e2e8f0;border:1px solid #334155;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-top:16px}
+footer{background:#0f172a;color:#64748b;padding:80px 0 40px;border-top:1px solid #1e293b}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:64px;margin-bottom:56px}
+.footer-brand .logo{margin-bottom:20px}
+.footer-brand p{font-size:14px;line-height:1.7;max-width:340px;color:#94a3b8}
+.footer-brand .addr{font-size:13px;line-height:1.6;margin-top:20px;color:#64748b}
+.footer-brand .addr a{color:#94a3b8;text-decoration:none}
+.footer-col h4{color:#fff;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:20px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:12px}
+.footer-col a{color:#94a3b8;text-decoration:none;font-size:14px;transition:color 0.2s}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #1e293b;padding-top:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:#64748b}
+.footer-bottom a{color:#64748b;text-decoration:none;margin-left:20px}
+.footer-bottom a:hover{color:#fff}
+@media (max-width:768px){
+.nav{padding:14px 16px}
+.logo img{height:56px}
+.nav-links{gap:12px}
+.nav-links a:not(.nav-cta):not(.nav-lang){display:none}
+.nav-cta{padding:9px 14px}
+.page-header{padding:56px 0 40px}
+.page-header .container{padding:0 16px}
+.page-header h1{font-size:32px}
+.legal-content{padding:40px 16px 60px}
+.legal-intro,.callout{padding:16px 18px}
+.footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+.footer-brand{grid-column:1/-1}
+footer .container{padding:0 16px}
+.footer-bottom a{margin-left:0;margin-right:16px}
+}
+@media (max-width:640px){
+.data-table thead{display:none}
+.data-table,.data-table tbody,.data-table tr,.data-table td{display:block;width:100%}
+.data-table tr{border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px;margin-bottom:12px}
+.data-table td{border:0;padding:4px 0}
+.data-table td::before{content:attr(data-label);display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#64748b}
+.links-grid{grid-template-columns:1fr}
+}
+</style>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="oa-legal">
+
+<header class="oa-top">
+<nav class="oa-nav" aria-label="Principal">
+<a href="/" class="oa-brand"><img src="/assets/icon-96.png" alt="" width="36" height="36"><span>OraAntes</span></a>
+<div class="oa-links">
+<a href="/privacy" class="oa-lang" hreflang="en" lang="en">English</a>
+<a href="/#lista" class="oa-cta-sm">Únete a la lista</a>
+</div>
+</nav>
+</header>
+
+<section class="page-header">
+<div class="container page-header-inner">
+<p class="eyebrow">OraAntes</p>
+<h1>Política de privacidad</h1>
+<p class="meta">Publicada el 29 de noviembre de 2026. Actualizada el 1 de diciembre de 2026.</p>
+</div>
+</section>
+
+<main class="legal-content">
+<div class="legal-intro">
+Esta política explica qué datos usa la app <strong>OraAntes</strong>, para qué los usa y dónde se guardan. En corto: tus intenciones se quedan en tu teléfono. La app no guarda tus chats. Solo sale del teléfono lo que le pides al ayudante de IA (tu texto, o tu foto si usas «Foto de la lectura»), y solo para crear tu respuesta. También sale la intención de la familia, si tú decides crearla y compartirla. Cuando OraAntes Plus esté disponible, RevenueCat recibirá un código anónimo y tu historial de compras en la app para revisar tu suscripción.
+</div>
+
+<h2>1. Quién es responsable de tus datos</h2>
+<p><strong>Gaba Brands LLC</strong> es el responsable de tus datos personales en OraAntes. Es una empresa de Wyoming, Estados Unidos.</p>
+<div class="callout">
+<strong>Gaba Brands LLC</strong>
+30 N Gould St STE 3698<br>
+Sheridan, WY 82801, Estados Unidos<br>
+Correo: <a href="mailto:contact@gababrands.com">contact@gababrands.com</a>
+</div>
+<!-- LAWYER: Mexico's privacy law asks for a full "aviso de privacidad integral". Check this page has every part it needs (identity and address, purposes, transfers, how to use ARCO rights, how to revoke consent, how we tell people about changes), and whether Gaba needs a named privacy contact person or a Mexican address. -->
+
+<h2>2. Lo más importante</h2>
+<ul>
+<li>No necesitas cuenta ni contraseña para usar OraAntes. No hay ningún tipo de inicio de sesión.</li>
+<li>No vendemos tus datos. No mostramos anuncios. No te rastreamos en otras apps ni sitios web. La app no tiene herramientas de anuncios ni de rastreo, y no usa el identificador de publicidad de tu teléfono.</li>
+<li>El bloqueo de oración todavía no está disponible. Cuando llegue al iPhone, las apps que elijas con Tiempo en pantalla nunca saldrán de tu iPhone. Nosotros no las veremos.</li>
+<li>Tus intenciones de oración y tus rachas se guardan en tu teléfono. La app no guarda tu chat con el ayudante. Cuando cierras la pantalla del ayudante, el chat se borra.</li>
+<li>La intención de la familia es distinta: si la creas, se guarda en nuestro servidor para que tu familia la vea con el enlace que tú compartes.</li>
+<li>El texto que le escribes al ayudante de IA, y la foto si usas «Foto de la lectura», pasan por nuestro servidor y por OpenRouter, y llegan a Claude, una IA hecha por Anthropic, solo para crear la respuesta. No guardamos la foto.</li>
+<li>Si dictas con el micrófono, el servicio de voz de tu teléfono convierte tu voz en texto. OraAntes no recibe ni guarda tu voz.</li>
+<li>Los pagos los hacen Apple o Google. Nunca vemos los datos de tu tarjeta.</li>
+</ul>
+
+<h2>3. Qué datos usamos y para qué</h2>
+<table class="data-table">
+<thead><tr><th>Dato</th><th>Dónde se guarda</th><th>Para qué</th></tr></thead>
+<tbody>
+<tr><td data-label="Dato">Apps que elijas para la oración (cuando llegue el bloqueo al iPhone)</td><td data-label="Dónde se guarda">Solo en tu iPhone. Apple nos dará un código cerrado. No veremos el nombre de las apps ni cuánto las usas.</td><td data-label="Para qué">Mostrar la oración antes de abrir esas apps.</td></tr>
+<tr><td data-label="Dato">Intenciones de oración y rachas</td><td data-label="Dónde se guarda">Solo en tu teléfono.</td><td data-label="Para qué">Mostrarte tus intenciones y tu avance.</td></tr>
+<tr><td data-label="Dato">Tu chat con el ayudante</td><td data-label="Dónde se guarda">En ningún lado. Se ve en la pantalla mientras el ayudante está abierto. Cuando cierras la pantalla, se borra.</td><td data-label="Para qué">Mostrarte el chat mientras lo usas.</td></tr>
+<tr><td data-label="Dato">Texto que le escribes al ayudante de IA</td><td data-label="Dónde se guarda">Pasa por nuestro servidor y por OpenRouter, y llega a Claude. No lo guardamos después de enviarte la respuesta. Los registros de nuestro servidor no incluyen el texto.</td><td data-label="Para qué">Crear la respuesta que ves en la app.</td></tr>
+<tr><td data-label="Dato">Foto de la lectura</td><td data-label="Dónde se guarda">Nosotros no la guardamos. La app la hace más pequeña en tu teléfono. Después pasa por nuestro servidor y por OpenRouter, y llega a Claude, solo para crear la explicación. Los registros de nuestro servidor no la incluyen. Lo que hacen los proveedores de IA con la foto está en la sección 5.</td><td data-label="Para qué">Explicarte la lectura, la estampa o el letrero de la foto.</td></tr>
+<tr><td data-label="Dato">Nombres que escribes en «Reza conmigo»</td><td data-label="Dónde se guarda">Van con tu texto a nuestro servidor, a OpenRouter y a Claude. No los guardamos después de enviarte la oración.</td><td data-label="Para qué">Crear una oración que menciona a esas personas.</td></tr>
+<tr><td data-label="Dato">Tu voz cuando dictas</td><td data-label="Dónde se guarda">OraAntes no la recibe ni la guarda. El servicio de voz de tu teléfono (Google en Android, Apple en iPhone) la convierte en texto.</td><td data-label="Para qué">Escribir por ti lo que dices.</td></tr>
+<tr><td data-label="Dato">Respuestas que reportas (tu pregunta y la respuesta)</td><td data-label="Dónde se guarda">En nuestro servidor, solo si tocas «Reportar respuesta». Guardamos tu pregunta, la respuesta y una forma codificada de tu código de soporte que no se puede revertir (un hash). Lo borramos a los 90 días.</td><td data-label="Para qué">Revisar errores y hacer más seguro al ayudante.</td></tr>
+<tr><td data-label="Dato">Código anónimo de la app</td><td data-label="Dónde se guarda">La app crea un código de soporte al azar en tu teléfono. Si borras todo en la app, la app crea un código nuevo. No es el identificador de tu teléfono ni tu cuenta de Apple o Google. Nuestro servidor solo guarda una forma codificada de ese código que no se puede revertir (un hash) y cuántos mensajes enviaste o cuántas intenciones de la familia creaste ese día. Borramos esa cuenta a los 2 días.</td><td data-label="Para qué">Contar el límite diario de mensajes y evitar abusos.</td></tr>
+<tr><td data-label="Dato">Dirección de internet (IP)</td><td data-label="Dónde se guarda">Nuestro servidor la usa para los límites diarios. En la base de datos no queda tu dirección tal cual: solo queda una forma codificada (un hash) con una cuenta del día. La borramos a los 2 días. Aparte, nuestro proveedor de servidor (Railway) guarda un registro técnico de cada pedido que llega a nuestro servidor, con tu dirección de internet (IP) y el tipo de navegador o app. Ese registro no incluye tu texto ni tu foto. Railway lo guarda hasta 90 días y después lo borra.</td><td data-label="Para qué">Evitar abusos y proteger el servicio.</td></tr>
+<tr><td data-label="Dato">Intención de la familia</td><td data-label="Dónde se guarda">En nuestro servidor, solo si creas una. Guardamos el texto y cuántas personas rezaron. Quien tiene el enlace la puede ver. Mira la sección 5.</td><td data-label="Para qué">Compartir la intención con tu familia y contar las oraciones.</td></tr>
+<tr><td data-label="Dato">Avisos de «Este pedido no está bien»</td><td data-label="Dónde se guarda">En nuestro servidor, solo si alguien con el enlace toca «Este pedido no está bien». Guardamos cuál intención es, la hora y una nota corta si se envía (140 letras como máximo). No guardamos quién dio el aviso. Lo borramos a los 90 días.</td><td data-label="Para qué">Que una persona de nuestro equipo revise la intención.</td></tr>
+<tr><td data-label="Dato">Primer nombre y marca de «Recé hoy»</td><td data-label="Dónde se guarda">En nuestro servidor. El nombre solo si la persona que reza lo escribe. La marca es un código al azar guardado como hash. Los borramos a los 2 días.</td><td data-label="Para qué">Mostrar quién rezó hoy y contar una oración por persona al día.</td></tr>
+<tr><td data-label="Dato">Estado de tu suscripción</td><td data-label="Dónde se guarda">Cuando OraAntes Plus esté disponible: en Apple o Google, y en RevenueCat, que nos ayudará a revisar tu suscripción con un código anónimo y tu historial de compras en la app.</td><td data-label="Para qué">Saber si tienes OraAntes Plus.</td></tr>
+<tr><td data-label="Dato">Reportes de fallas de la app</td><td data-label="Dónde se guarda">Solo los reportes que Apple y Google ya hacen, si tú los permites en tu teléfono. La app no tiene una herramienta propia de reportes de fallas.</td><td data-label="Para qué">Encontrar y arreglar errores.</td></tr>
+<tr><td data-label="Dato">Reportes de errores del servidor</td><td data-label="Dónde se guarda">En Sentry (Functional Software, Inc., Estados Unidos), solo cuando nuestro servidor tiene un error. Incluyen la hora, la ruta del servidor y la versión del código. Quitamos tu texto, tu foto, nombres, correos, teléfonos y tu dirección de internet (IP) antes de enviarlos. Sentry también recibe un aviso cuando alguien toca «Este pedido no está bien»: solo un número del aviso, el código de la intención y la hora. Nunca el texto, un nombre ni la IP.</td><td data-label="Para qué">Encontrar y arreglar errores de nuestro servidor. Avisar a nuestro equipo para revisar una intención.</td></tr>
+<tr><td data-label="Dato">Lista de espera (tu correo, tu primer nombre si lo escribes, el idioma y el teléfono que usas)</td><td data-label="Dónde se guarda">En nuestro servidor (Railway, Estados Unidos), solo si te unes a la lista en esta página web. Mira «Lista de espera», abajo.</td><td data-label="Para qué">Avisarte por correo cuando la app esté disponible.</td></tr>
+<tr><td data-label="Dato">Correos que nos escribes</td><td data-label="Dónde se guarda">En nuestro correo.</td><td data-label="Para qué">Responderte y ayudarte.</td></tr>
+</tbody>
+</table>
+<p><strong>Analítica:</strong> no usamos herramientas de analítica. No registramos qué pantallas ves ni qué botones tocas.</p>
+<p><strong>Tipografías de este sitio web:</strong> las páginas de oraantes.com cargan sus tipografías desde Google Fonts. Cuando tu navegador las carga, Google recibe tu dirección de internet (IP), como pasa con cualquier sitio que visitas.</p>
+<h3 id="lista">Lista de espera</h3>
+<p>Si te unes a la lista de espera en <a href="/">oraantes.com</a>:</p>
+<ul>
+<li><strong>Qué guardamos:</strong> tu correo, tu primer nombre si lo escribes, el idioma del correo (español o inglés) y el teléfono que usas (Android o iPhone). También guardamos la fecha y la versión del permiso que marcaste, y de qué publicación o anuncio llegaste, si el enlace lo dice. No guardamos tu dirección de internet (IP) con tu correo.</li>
+<li><strong>Para qué:</strong> solo para avisarte por correo cuando la app esté disponible. No lo usamos para nada más, no lo vendemos y no lo compartimos para anuncios.</li>
+<li><strong>Dónde:</strong> en nuestro servidor (Railway, Estados Unidos). El día que salga la app, nuestro proveedor de correo recibirá tu correo y tu primer nombre para enviarte el aviso.</li>
+<li><strong>Cuánto tiempo:</strong> hasta que salga la app y 90 días más. Después lo borramos. Si nos pides borrarlo antes, lo borramos antes.</li>
+<li><strong>Cómo salir de la lista:</strong> escribe a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a> desde ese correo y lo borramos. También puedes darte de baja con el enlace del correo que te enviemos.</li>
+</ul>
+<p><strong>Avisos:</strong> los avisos diarios (mañana, Ángelus y noche) los crea tu teléfono. Son avisos locales. No enviamos avisos desde un servidor, no guardamos un token de notificaciones y no enviamos tus datos para eso.</p>
+
+<h2>4. Lo que se queda en tu teléfono</h2>
+<p>El bloqueo de oración todavía no está disponible. Cuando llegue al iPhone, OraAntes usará Tiempo en pantalla de Apple. Tú elegirás tus apps en una pantalla de Apple. Apple le dará a OraAntes solo un código cerrado. Con ese código la app podrá mostrar la oración, pero no podrá saber qué apps elegiste. Ese código nunca saldrá de tu iPhone. Así lo diseñó Apple.</p>
+<p>Tus intenciones y tus rachas también se quedan en tu teléfono. La única excepción es la intención de la familia que tú decides crear y compartir (mira la sección 5). La app no guarda tu chat con el ayudante. Si tienes activado el respaldo de iCloud o de Google en tu teléfono, Apple o Google pueden guardar una copia en tu respaldo. Eso lo manejan ellos con tu cuenta, no nosotros.</p>
+<p>OraAntes para Android aún no tiene el bloqueo de apps.</p>
+
+<h2>5. El ayudante de IA, la foto, el dictado y la intención de la familia</h2>
+<p>El ayudante de IA funciona con Claude, un modelo de IA de <strong>Anthropic, PBC</strong> (Estados Unidos). Nuestro servidor envía tu texto (y tu foto, si usas «Foto de la lectura») a Claude por medio de <strong>OpenRouter, Inc.</strong> (Estados Unidos), un servicio que conecta apps con modelos de IA. Claude puede funcionar en Anthropic o en los servidores de Amazon Web Services o Google Cloud que hacen funcionar Claude para Anthropic.</p>
+<ul>
+<li><strong>Antes de tu primer mensaje</strong>, la app te pide permiso para enviar lo que le pides a nuestro servidor, a OpenRouter y a Claude de Anthropic. También debes confirmar que tienes 18 años o más. Sin ese permiso, el ayudante no se activa. Todo lo demás de la app funciona igual.</li>
+<li><strong>Qué reciben:</strong> el texto que escribes y los mensajes anteriores de ese chat, para que la respuesta tenga sentido, y nuestras instrucciones para el ayudante. Según lo que pidas, la app también envía el Evangelio o los misterios del Rosario del día, y una de tus intenciones guardadas, para que la oración o la respuesta hable de ella. En «Reza conmigo» envía lo que te preocupa y los primeros nombres que escribes en «¿Por quién rezas?». En «El Evangelio para tus hijos» envía solo el Evangelio del día y si es para niños o para adolescentes.</li>
+<li><strong>Qué no recibe:</strong> tu nombre, tu correo ni las apps que elegiste.</li>
+<li><strong>Cómo lo usan:</strong> OpenRouter y Anthropic trabajan para nosotros como proveedores y usan tu texto solo para crear la respuesta. En cada mensaje le pedimos a OpenRouter que use solo proveedores que no usan tu texto para entrenar modelos de IA ni lo guardan para sus propios fines. Los proveedores pueden guardar lo que reciben por un tiempo para evitar abusos: Anthropic dice que lo borra en un plazo de 30 días, y que lo puede guardar hasta 2 años si un sistema automático lo marca por posible abuso. OpenRouter no guarda el texto de tus mensajes. <!-- SETUP: when the OpenRouter account is made, keep "prompt logging" OFF. --></li>
+<li><strong>Dónde:</strong> nuestro servidor (en Railway), OpenRouter y Anthropic están en Estados Unidos.</li>
+</ul>
+<p>Un consejo: no escribas en el chat datos que no quieres compartir, como tu nombre completo, tu dirección o datos de otras personas.</p>
+
+<h3>Foto de la lectura</h3>
+<p>Puedes tomar o elegir una foto de tu misal, de una estampa, de un letrero de la iglesia o de una página de la Biblia, y el ayudante te explica qué dice.</p>
+<ul>
+<li>Para tomar o elegir la foto, tu teléfono te pide permiso para la cámara o para tus fotos. Solo se envía la foto que tú eliges.</li>
+<li>La app hace la foto más pequeña en tu teléfono y la envía una sola vez, con tu pregunta si escribes una.</li>
+<li>La foto pasa por nuestro servidor y por OpenRouter, y llega a Claude, solo para crear la explicación. Sigue las mismas reglas que tu texto: OpenRouter solo usa proveedores que no la usan para entrenar modelos de IA ni la guardan para sus propios fines. Anthropic la puede guardar por un tiempo para evitar abusos, igual que tu texto (mira arriba).</li>
+<li>No guardamos la foto. Nuestro servidor la tiene en memoria solo mientras crea la respuesta. No la escribe en disco ni en la base de datos, y no aparece en los registros. La app tampoco la guarda con tus datos.</li>
+<li>No mandes fotos con caras ni con datos personales.</li>
+</ul>
+
+<h3>Dictado por voz</h3>
+<p>En el chat puedes tocar el micrófono y hablar en vez de escribir. Tu teléfono te pide permiso para el micrófono. El servicio de voz de tu teléfono convierte tu voz en texto: en Android, por lo general es el de Google; en iPhone, el de Apple. Según tu teléfono y sus ajustes, ese servicio puede procesar tu voz en los servidores de Google o de Apple, bajo sus propias políticas. OraAntes no graba, no recibe y no guarda tu voz. Solo recibe el texto, que aparece en la caja del chat. Ese texto sale del teléfono solo cuando tocas «Enviar», igual que si lo escribieras.</p>
+
+<h3>«Reza conmigo» y los nombres</h3>
+<p>En «Reza conmigo» puedes escribir lo que te preocupa y los primeros nombres de las personas por quienes rezas. Esos nombres van con tu texto a nuestro servidor, a OpenRouter y a Claude, para que la oración los mencione. No los guardamos después de enviarte la oración. Escribe solo primeros nombres, sin apellidos ni otros datos.</p>
+
+<h3>Intención de la familia</h3>
+<p>Con «Intención de la familia» escribes una intención, compartes un enlace (por ejemplo, por WhatsApp) y tu familia marca «Recé hoy» desde donde esté. Para eso guardamos en nuestro servidor:</p>
+<ul>
+<li><strong>El texto de la intención</strong> y cuántas personas rezaron. No guardamos tu código de la app junto con la intención. El texto no puede llevar enlaces, teléfonos ni correos.</li>
+<li><strong>Un primer nombre</strong>, solo si la persona que reza lo escribe al tocar «Recé hoy». Lo borramos a los 2 días.</li>
+<li><strong>Una marca al azar</strong> por persona, para contar una sola oración al día. Solo guardamos una forma codificada que no se puede revertir (un hash) y la borramos a los 2 días.</li>
+</ul>
+<p>Cualquier persona que tenga el enlace puede ver el texto, cuántas personas rezaron y los primeros nombres de ese día, en la app o en la página web del enlace. El enlace es largo y al azar, así que nadie lo puede adivinar, y la página no aparece en buscadores. Tú decides a quién se lo mandas.</p>
+<p>Cuando cierras la intención en la app («Cerrar la intención»), borramos el texto y los nombres al momento, y lo que queda a los 30 días. Si nadie reza por ella en 180 días, también la borramos. La intención de la familia no usa el ayudante de IA: su texto no va a OpenRouter ni a Claude.</p>
+<p>Quien tiene el enlace puede tocar «Este pedido no está bien» para avisarnos. Guardamos cuál intención es, la hora y una nota corta si se envía. No guardamos quién dio el aviso. Una persona de nuestro equipo revisa la intención. Borramos el aviso a los 90 días.</p>
+
+<h2>6. Pagos</h2>
+<p>Cuando OraAntes Plus esté disponible, se pagará solo por la App Store de Apple o por Google Play. Apple o Google cobrarán y guardarán tus datos de pago. Nunca veremos el número de tu tarjeta. La app solo sabrá si tu suscripción está activa. Lo revisará con RevenueCat, que nos ayudará a revisar tu suscripción con un código anónimo y tu historial de compras en la app.</p>
+
+<h2>7. Datos sensibles: tu fe</h2>
+<p>Tus preguntas de fe y tus intenciones pueden mostrar tus creencias religiosas. La ley trata esos datos como sensibles. Por eso:</p>
+<ul>
+<li>No guardamos tus intenciones personales, tus chats ni tus fotos en nuestros servidores. Solo guardamos una pregunta y su respuesta si tú reportas la respuesta, y la intención de la familia si tú la creas para compartirla.</li>
+<li>El texto y la foto que le das al ayudante solo pasan para crear la respuesta.</li>
+<li>Te pedimos tu permiso claro antes de tu primer mensaje al ayudante.</li>
+<li>Puedes quitar ese permiso cuando quieras en la app: Ajustes &gt; «Apagar el acompañante».</li>
+</ul>
+<!-- LAWYER: Mexico asks for express, written consent for sensitive data such as religious beliefs. Is an in-app consent tap (an electronic means) enough, and does the consent screen need the full privacy notice link and a record of the consent? -->
+
+<h2>8. Personas menores de edad</h2>
+<p>OraAntes es para personas adultas de 18 años o más. Las mamás y los papás pueden usar la app para ellos mismos. OraAntes no es un control parental. No sirve para limitar el teléfono de otra persona.</p>
+<p>«El Evangelio para tus hijos» es para que una mamá, un papá u otra persona adulta lo lea con sus hijos. Lo usa la persona adulta, no el niño. La app no pide datos de tus hijos: solo envía al ayudante el Evangelio del día y si es para niños de 6 a 9 años o para adolescentes.</p>
+<p>En algunos estados de Estados Unidos, la ley pide que Google Play nos diga el rango de edad de la cuenta. Lo usamos solo para no abrir la app a menores de 18 años. No lo guardamos ni lo compartimos.</p>
+<p>No pedimos ni guardamos datos de menores a sabiendas. Si crees que un menor nos dio datos, escríbenos a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a> y los borramos.</p>
+
+<h2>9. Con quién compartimos datos</h2>
+<p>No vendemos, rentamos ni cambiamos tus datos. Solo los compartimos en estos casos:</p>
+<ul>
+<li><strong>Proveedores que trabajan para nosotros:</strong> Anthropic (para el ayudante de IA y la foto de la lectura), RevenueCat (para revisar tu suscripción, cuando OraAntes Plus esté disponible), OpenRouter (para conectar el ayudante con Claude), Railway (nuestro proveedor de servidor), Sentry (para encontrar errores en nuestro servidor y avisarnos de una intención reportada) y nuestro proveedor de correo. Solo usan los datos para darnos su servicio.</li>
+<li><strong>Apple y Google:</strong> para entregar la app y, cuando OraAntes Plus esté disponible, cobrar la suscripción, bajo sus propias políticas. Si dictas, tu teléfono usa el servicio de voz de Google o de Apple, también bajo sus políticas.</li>
+<li><strong>Las personas con el enlace de una intención de la familia:</strong> ven el texto, cuántas personas rezaron y los primeros nombres de ese día. Tú decides a quién mandas el enlace.</li>
+<li><strong>Autoridades:</strong> si una ley o una orden válida nos obliga.</li>
+<li><strong>Venta de la empresa:</strong> si Gaba Brands se une con otra empresa o se vende, los datos pueden pasar a la nueva empresa. Te avisamos antes en esta página.</li>
+</ul>
+<p>Si vives fuera de Estados Unidos, tus datos se procesan en Estados Unidos.</p>
+<!-- LAWYER: Mexico transfer rules. Is sending data to processors (encargados) in the US covered by this notice, or does any transfer need extra consent words? -->
+
+<h2>10. Cuánto tiempo guardamos los datos</h2>
+<ul>
+<li><strong>Texto del ayudante:</strong> no lo guardamos después de enviarte la respuesta.</li>
+<li><strong>Respuestas reportadas:</strong> 90 días; después las borramos.</li>
+<li><strong>Cuenta diaria de mensajes:</strong> 2 días; después la borramos.</li>
+<li><strong>Foto de la lectura:</strong> no la guardamos. Solo está en la memoria del servidor mientras se crea la respuesta.</li>
+<li><strong>Nombres de «Reza conmigo»:</strong> no los guardamos después de enviarte la oración.</li>
+<li><strong>Intención de la familia:</strong> hasta que la cierras. Al cerrarla borramos el texto y los nombres al momento, y lo demás a los 30 días. Si nadie reza por ella en 180 días, la borramos.</li>
+<li><strong>Avisos de «Este pedido no está bien»:</strong> 90 días; después los borramos.</li>
+<li><strong>Primeros nombres y marcas de «Recé hoy»:</strong> 2 días; después los borramos.</li>
+<li><strong>Forma codificada (hash) de tu dirección de internet (IP):</strong> 2 días; después la borramos.</li>
+<li><strong>Reportes de errores del servidor:</strong> hasta 90 días.</li>
+<li><strong>Registro técnico de nuestro proveedor de servidor (Railway), con la dirección de internet (IP):</strong> hasta 90 días.</li>
+<li><strong>Lista de espera:</strong> hasta que salga la app y 90 días más, o hasta que nos pidas borrarla.</li>
+<li><strong>Correos:</strong> el tiempo que necesitamos para ayudarte y cumplir la ley.</li>
+<li><strong>Datos en tu teléfono:</strong> hasta que los borras o borras la app.</li>
+</ul>
+
+<h2>11. Seguridad</h2>
+<p>Todo lo que sale de la app viaja cifrado (HTTPS). Solo las personas que lo necesitan para su trabajo pueden ver los datos del servidor. Ningún sistema es 100% seguro, pero cuidamos tus datos y guardamos lo mínimo.</p>
+
+<h2>12. Tus derechos</h2>
+<h3>Si vives en México (derechos ARCO)</h3>
+<p>Tienes derecho a:</p>
+<ul>
+<li><strong>Acceso:</strong> saber qué datos tuyos tenemos.</li>
+<li><strong>Rectificación:</strong> corregir datos que estén mal.</li>
+<li><strong>Cancelación:</strong> pedir que borremos tus datos.</li>
+<li><strong>Oposición:</strong> pedir que no usemos tus datos para algo.</li>
+</ul>
+<p>También puedes quitar tu permiso y pedir que limitemos el uso de tus datos.</p>
+<p><strong>Cómo pedirlo:</strong> escribe a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a> con tu nombre, el derecho que quieres usar, qué datos son y cómo te contactamos. Si tu pedido es sobre datos del servidor, incluye el código de soporte que ves en la app, en Ajustes &gt; «Código de soporte». Te respondemos en un plazo máximo de 20 días. Si no estás de acuerdo con la respuesta, puedes acudir a la autoridad de protección de datos de México.</p>
+<!-- LAWYER: under the 2025 Mexican data law, is it 20 business days or 20 calendar days, is there a second period to apply the answer, which ID proof can we ask for, and what is the right name of the data protection authority today? -->
+
+<h3>Si vives en Estados Unidos</h3>
+<p>Según tu estado, puedes tener derecho a saber qué datos tenemos, recibir una copia, corregirlos, borrarlos y decir que no a su venta o a anuncios dirigidos. Nosotros no vendemos tus datos ni los usamos para anuncios dirigidos. Para usar tus derechos, escribe a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a>. Si decimos que no, puedes pedirnos que lo revisemos otra vez. Si aún no estás de acuerdo, puedes contactar a la oficina del fiscal general (Attorney General) de tu estado. Nunca te tratamos distinto por usar tus derechos.</p>
+<!-- LAWYER: which US state privacy laws apply to Gaba at its size, and does this general wording cover them (appeal process, response time, authorized agents)? -->
+
+<h3>Si vives en otro país</h3>
+<p>Escríbenos a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a>. Te ayudamos según la ley de tu país. <!-- LAWYER: needed only if the app launches in the EU or UK (legal basis, representative, transfer rules). --></p>
+
+<h2>13. Cómo borrar tus datos</h2>
+<ul>
+<li><strong>Datos en tu teléfono:</strong> borra la app. Así se borran tus intenciones y tus rachas. Cuando llegue el bloqueo de oración al iPhone, borrar la app también quitará el bloqueo y las apps que elegiste. También puedes borrarlos en la app, en Ajustes &gt; «Borrar todo en el teléfono».</li>
+<li><strong>Datos en nuestro servidor:</strong> escribe a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a> con el código de soporte de la app. Borramos tus reportes y tu cuenta diaria de mensajes. Copia tu código antes de borrar la app o de usar «Borrar todo en el teléfono»: después la app crea un código nuevo, y sin el código anterior no podemos encontrar tus reportes. De todos modos, tus reportes se borran solos a los 90 días y la cuenta diaria a los 2 días.</li>
+<li><strong>Intención de la familia:</strong> ciérrala en la app con «Cerrar la intención». Borramos el texto y los nombres al momento. Borrar la app no cierra la intención. Si ya no tienes la app, escríbenos con el enlace y la borramos.</li>
+<li><strong>Lista de espera:</strong> escribe a <a href="mailto:contact@gababrands.com">contact@gababrands.com</a> desde el correo que usaste y lo borramos.</li>
+<li><strong>Cuenta:</strong> OraAntes no tiene cuentas, así que no hay una cuenta que borrar.</li>
+</ul>
+<p>Ojo: borrar la app no cancela tu suscripción. Cancélala en Apple o Google. Mira cómo en la página de <a href="/soporte">Soporte</a>.</p>
+
+<h2>14. Cambios a esta política</h2>
+<p>Si cambiamos esta política, publicamos la nueva versión aquí y cambiamos la fecha de arriba. Si el cambio es importante, también te avisamos en las notas de la siguiente actualización de la app.</p>
+
+<h2>15. Contacto</h2>
+<div class="callout">
+<strong>Gaba Brands LLC</strong>
+30 N Gould St STE 3698<br>
+Sheridan, WY 82801, Estados Unidos<br>
+Correo: <a href="mailto:contact@gababrands.com">contact@gababrands.com</a>
+</div>
+<p>Lee también los <a href="/terminos">Términos de uso</a>.</p>
+</main>
+
+<footer class="oa-foot">
+<div class="oa-foot-in">
+<div>
+<a href="/" class="oa-brand"><img src="/assets/icon-96.png" alt="" width="36" height="36"><span>OraAntes</span></a>
+<p>OraAntes es una app de Gaba Brands LLC. No es una app oficial de la Iglesia católica.</p>
+<p class="addr">Gaba Brands LLC<br>30 N Gould St STE 3698<br>Sheridan, WY 82801<br><a href="mailto:contact@gababrands.com">contact@gababrands.com</a></p>
+</div>
+<div class="oa-foot-cols">
+<div><h4>OraAntes</h4><ul>
+<li><a href="/">Inicio</a></li>
+<li><a href="/privacidad">Privacidad</a></li>
+<li><a href="/terminos">Términos</a></li>
+<li><a href="/soporte">Soporte</a></li>
+</ul></div>
+<div><h4 lang="en">In English</h4><ul lang="en">
+<li><a href="/en/" hreflang="en">Home</a></li>
+<li><a href="/privacy" hreflang="en">Privacy</a></li>
+<li><a href="/terms" hreflang="en">Terms</a></li>
+<li><a href="/support" hreflang="en">Support</a></li>
+</ul></div>
+</div>
+</div>
+<div class="oa-foot-bottom">&copy; 2026 Gaba Brands LLC. Todos los derechos reservados.</div>
+</footer>
+
+</body>
+</html>

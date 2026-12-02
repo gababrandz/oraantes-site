@@ -1,0 +1,8 @@
+# Old or guessed paths -> the right page
+/es / 301
+/es/ / 301
+/es/* /:splat 301
+/lista /#lista 301
+/waitlist /en/#lista 301
+/privacy-policy /privacy 301
+/terminos-y-condiciones /terminos 301
